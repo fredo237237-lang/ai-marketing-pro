@@ -1,0 +1,6 @@
+{
+  "name": "AI Marketing Pro",
+  "description": "Plateforme marketing automatisée par IA pour entrepreneurs et commerçants : création de posts sociaux, publicités, fiches produits, stratégies, CRM prospects, planificateur et assistant IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

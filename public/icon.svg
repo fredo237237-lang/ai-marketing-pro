@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AI Marketing Pro">
+  <rect width="512" height="512" rx="112" fill="#0B132B"/>
+  <g transform="translate(256 256)">
+    <polygon points="0,-138 -118,-10 -56,-10 -56,128 0,68" fill="#7C3AED"/>
+    <polygon points="0,-138 118,-10 56,-10 56,128 0,68" fill="#FFFFFF"/>
+    <polygon points="0,-42 -56,18 -56,128 0,68" fill="#EDE9FE"/>
+    <polygon points="0,-42 56,18 56,128 0,68" fill="#5B21B6"/>
+  </g>
+</svg>
